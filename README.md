@@ -16,7 +16,7 @@ A faceted image collection of travel photos, with a hand-built facet taxonomy, a
 | Hand-classified sample | `Hand_Classified_Sample.csv`, `facetlabeling/HandLabeled_NatalieCrawford.csv` | ✅ |
 | Faceted browser | `facetbrowser_nataliecrawford.html` | ✅ |
 | Classification code, inputs + output | `classification/` | ✅ |
-| Retrieval system, query set, relevance judgments | `retrieval/` | **TODO** |
+| Retrieval system, query set, relevance judgments | `retrieval/` | ✅ |
 | Written report | `report/` | **TODO** |
 
 ---
@@ -65,12 +65,30 @@ The file is about 32 MB, so it may take a few seconds to load.
 3. Choose **Runtime → Run all**.
 4. The notebook writes the predicted labels to a CSV, which you can download from the Files panel.
 
-## 5. Retrieval System — TODO
+## 5. Retrieval System
 
-- **TODO:** retrieval system code
-- **TODO:** query set
-- **TODO:** relevance judgments file
-- **TODO:** how to run it
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nataliecrawford/INFO202FinalProjectNatalieCrawford/blob/main/retrieval/final_project_retrieval_nataliecrawford.ipynb)
+
+Dense retrieval with CLIP (from HW5), evaluated on my own query set and relevance judgments and compared against the faceted browser. For each information need, the query goes to CLIP and the matching facet filter stands in for browsing.
+
+- **Notebook (retrieval system code):** `retrieval/final_project_retrieval_nataliecrawford.ipynb`. Use the Colab button above or the [PDF version](retrieval/final_project_retrieval_nataliecrawford.ipynb%20-%20Colab.pdf).
+- **Inputs** (in `retrieval/notebook_inputs/`):
+  - `travel_photos_640px.zip` The photos and captions
+  - `final_retrieval_data.zip` Contains `queries.csv`, `photo_facets_full.csv` (the full collection's facet labels) and `bm25_judgments.csv`
+  - `judgements.csv` My relevance judgments
+- **Query set:** `retrieval/notebook_inputs/queries.csv`. 12 information needs, each with a written need, the text query sent to CLIP, and the facet filter used for browsing.
+- **Relevance judgments:** `retrieval/notebook_inputs/judgements.csv`. 118 binary judgments (1 = relevant, 0 = not), about 10 photos per need: CLIP's top 5 plus 5 random photos from that need's facet filter.
+- **Results (output):**
+  - `retrieval/retrieval_metrics_per_query.csv` P@5, AP@5 and nDCG@5 for CLIP, per query
+  - `retrieval/browse_vs_query.csv` Facet filter precision vs. CLIP P@5 for each need, and which one did better
+
+**How to run it:**
+1. Click **Open in Colab** above.
+2. Choose **Runtime → Change runtime type → T4 GPU**.
+3. Choose **Runtime → Run all**.
+4. When the notebook asks, upload `travel_photos_640px.zip`, then `final_retrieval_data.zip`, from `retrieval/notebook_inputs/`.
+5. Section 6 writes `judgments_to_label.csv` with the photos to judge. To reuse my judgments, skip labeling and upload `judgements.csv` when section 7 asks for the judgments file.
+6. The notebook writes the two results CSVs, which you can download from the Files panel.
 
 ## 6. Written Report — TODO
 
