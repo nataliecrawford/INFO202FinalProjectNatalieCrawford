@@ -1,0 +1,13 @@
+query_id,query,browse_filter,browse_size,n_sampled,browse_P,browse_est_relevant,clip_P@5,clip_relevant,clip_hits_in_filter,higher_precision
+q01,city skyline from above,physical_setting=Urban; subject=Built; activity=Documenting the location,79,5,0.0,0.0,1.0,5,1,query (CLIP)
+q02,the location with the most architecture and landscape focused images,physical_setting=Coastal|Nature; subject=Built,19,5,1.0,19.0,0.8,4,2,browse
+q03,images focused on food,subject=Food & Drink,81,5,1.0,81.0,1.0,5,5,about even
+q04,narrow street images,physical_setting=Urban; subject=Built,82,5,0.6,49.2,1.0,5,4,query (CLIP)
+q05,images focused on myself/people,activity=Putting myself in the frame|Sharing the experience,150,5,0.8,120.0,1.0,5,5,query (CLIP)
+q06,cliff photos,physical_setting=Coastal; subject=Nature,28,5,0.2,5.6,0.8,4,3,query (CLIP)
+q07,everyday city life,activity=Everyday life,8,5,1.0,8.0,0.6,3,0,browse
+q08,studying and notetaking in lectures,physical_setting=Indoor; activity=Everyday life,4,4,0.25,1.0,0.4,2,1,query (CLIP)
+q09,alcoholic drinks,subject=Food & Drink,81,5,0.2,16.2,1.0,5,4,query (CLIP)
+q10,bodies of water,physical_setting=Coastal,72,5,0.8,57.6,1.0,5,2,query (CLIP)
+q11,night out in Leeds,stop=leeds; time_of_day=Night,24,5,0.8,19.2,0.8,4,3,about even
+q12,Italian food,country=Italy; subject=Food & Drink,24,5,1.0,24.0,1.0,5,4,about even

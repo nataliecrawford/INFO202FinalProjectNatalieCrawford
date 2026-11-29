@@ -1,0 +1,13 @@
+query_id,need,query,browse_filter
+q01,I want to find photos taken from above a city so I can see how the buildings and streets fit together.,city skyline from above,physical_setting=Urban; subject=Built; activity=Documenting the location
+q02,I want to find photos that show both the architecture and the surrounding landscape so I can remember which places impressed me most.,the location with the most architecture and landscape focused images,physical_setting=Coastal|Nature; subject=Built
+q03,I want to find photos of meals I had while traveling so I can make a food collage. I’m looking for pictures where the food is the main subject.,images focused on food,subject=Food & Drink
+q04,I want a photo of a narrow street with buildings on both sides so I can show what it felt like to walk through the town.,narrow street images,physical_setting=Urban; subject=Built
+q05,"I am trying to find photos to post on Instagram, so I am looking for all images where I am in it",images focused on myself/people,activity=Putting myself in the frame|Sharing the experience
+q06,"I visited a lot of cliffs, and I would like to see them all together, to remember just how many I saw",cliff photos,physical_setting=Coastal; subject=Nature
+q07,"I want photos that capture everyday life in a city, such as people walking, talking, or going about their day.",everyday city life,activity=Everyday life
+q08,"I am looking for images related to my time spent studying, not traveling.",studying and notetaking in lectures,physical_setting=Indoor; activity=Everyday life
+q09,"I want to find all the photos containing alcohol, so I can recall what drinks I tried and which I liked",alcoholic drinks,subject=Food & Drink
+q10,"I want to find all the photos where water is visible, including beach photos, views of the ocean, and cliffs overlooking the sea",bodies of water,physical_setting=Coastal
+q11,I want my night photos from Leeds to remember going out with friends there.,night out in Leeds,stop=leeds; time_of_day=Night
+q12,I want every food photo from Italy to compare what I ate in different Italian cities.,Italian food,country=Italy; subject=Food & Drink
