@@ -92,8 +92,7 @@ Dense retrieval with CLIP (from HW5), evaluated on my own query set and relevanc
 6. The notebook writes the two results CSVs, which you can download from the Files panel.
 
 ## 6. Written Report
-
-The full report is in [202_Final_Project_Report_-_Natalie_Crawford.pdf](202_Final_Project_Report_-_Natalie_Crawford.pdf) (around 2,000 words, excluding AI statement and citations). It covers:
+The full report is in [202 Final Project Report - Natalie Crawford.pdf](202%20Final%20Project%20Report%20-%20Natalie%20Crawford.pdf) (around 2,000 words, excluding AI statement and citations). It covers:
 
 - **Taxonomy and theory (Section 2):** six facets, four of them invented, each with its classificatory principle, exclusivity rules, and orthogonality checks. It discusses classical vs. prototype categories (Glushko, Hearst, Lakoff) and the None/Other residual category.
 - **Faceted browser (Section 3):** a standalone HTML browser for all 485 photos, with live filter counts, a model-prediction tag, a label-source filter, and CLIP/BM25 "Search by meaning."
