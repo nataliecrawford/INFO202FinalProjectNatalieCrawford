@@ -90,11 +90,14 @@ Dense retrieval with CLIP (from HW5), evaluated on my own query set and relevanc
 5. Section 6 writes `judgments_to_label.csv` with the photos to judge. To reuse my judgments, skip labeling and upload `judgements.csv` when section 7 asks for the judgments file.
 6. The notebook writes the two results CSVs, which you can download from the Files panel.
 
-## 6. Written Report — TODO
+## 6. Written Report
 
-- **TODO:** upload the report (about 2000 words, excluding citations), covering:
-  - the taxonomy and its theoretical grounding
-  - the faceted browser
-  - the classification experiment compared against the hand-built facets
-  - the retrieval system and its evaluation
-  - a reflection on what the scheme silences
+The full report is in `report/INFO202_FinalReport_NatalieCrawford.pdf` (about 2,000 words, excluding citations). It covers:
+
+- **Taxonomy and theory (Section 2):** six facets, four of them invented, each with its classificatory principle, exclusivity rules, and orthogonality checks. It discusses classical vs. prototype categories (Glushko, Hearst, Lakoff) and the None/Other residual category.
+- **Faceted browser (Section 3):** a standalone HTML browser for all 485 photos, with live filter counts, a model-prediction tag, a label-source filter, and CLIP/BM25 "Search by meaning."
+- **Hand-classified sample (Section 4):** 300 photos, stratified across all 21 stops, used as ground truth.
+- **Classification and error analysis (Section 5):** bag-of-words logistic regression per facet with 5-fold stratified cross-validation, compared with majority baselines. It also covers specific errors (london_image24, leeds_image19) and what the facets left out.
+- **Retrieval and evaluation (Section 6):** BM25 vs. CLIP across 12 information needs with my own relevance judgments (P@5, MAP@5, nDCG@5), plus browsing vs. querying for each need.
+- **What the scheme silences (Section 7):** a reflection drawing on Bowker & Star.
+- **AI usage:** what Claude wrote, how I verified it, and what's still unclear.
