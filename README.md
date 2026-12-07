@@ -16,11 +16,11 @@ A faceted image collection of travel photos, with a hand-built facet taxonomy, a
 | Component | Location | Status |
 |---|---|---|
 | Data (images + captions) | `data/` | ✅ |
-| Hand-classified sample | `Hand_Classified_Sample.csv`, `facetlabeling/HandLabeled_NatalieCrawford.csv` | ✅ |
+| Hand-classified sample | `hand-labeled/`, `facetlabeling/HandLabeled_NatalieCrawford.csv` | ✅ |
 | Faceted browser | `facetbrowser_nataliecrawford.html` | ✅ |
 | Classification code, inputs + output | `classification/` | ✅ |
 | Retrieval system, query set, relevance judgments | `retrieval/` | ✅ |
-| Written report | `report/` | ✅ |
+| Written report | `final written report/` | ✅ |
 
 ---
 
