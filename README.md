@@ -5,6 +5,7 @@
 A faceted image collection of travel photos, with a hand-built facet taxonomy, a hand-labeled sample, classifier-predicted labels for the full collection, and a faceted browser for exploring it.
 
 🔗 **Live site:** https://nataliecrawford.github.io/INFO202FinalProjectNatalieCrawford/
+> It can also be open by downloading the facet browser html file and opening it locally.
 
 ---
 
