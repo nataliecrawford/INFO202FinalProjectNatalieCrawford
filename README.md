@@ -2,6 +2,8 @@
 
 **Natalie Crawford**
 
+> **Recommended:** Open this project in the GitHub repository rather than from the ZIP file: [github.com/nataliecrawford/INFO202FinalProjectNatalieCrawford](https://github.com/nataliecrawford/INFO202FinalProjectNatalieCrawford/). The links between files, the rendered notebooks, and the report PDF all work there. The faceted browser also runs live at [nataliecrawford.github.io/INFO202FinalProjectNatalieCrawford](https://nataliecrawford.github.io/INFO202FinalProjectNatalieCrawford/), so you don't need to download anything. The ZIP has the same files for offline use.
+
 A faceted image collection of travel photos, with a hand-built facet taxonomy, a hand-labeled sample, classifier-predicted labels for the full collection, and a faceted browser for exploring it.
 
 🔗 **Live site:** https://nataliecrawford.github.io/INFO202FinalProjectNatalieCrawford/
