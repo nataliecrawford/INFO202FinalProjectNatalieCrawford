@@ -17,7 +17,7 @@ A faceted image collection of travel photos, with a hand-built facet taxonomy, a
 | Faceted browser | `facetbrowser_nataliecrawford.html` | ✅ |
 | Classification code, inputs + output | `classification/` | ✅ |
 | Retrieval system, query set, relevance judgments | `retrieval/` | ✅ |
-| Written report | `report/` | **TODO** |
+| Written report | `report/` | ✅ |
 
 ---
 
